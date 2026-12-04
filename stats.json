@@ -1,54 +1,54 @@
 {
-  "live_stake": "13692072138093",
+  "live_stake": "13708635081478",
   "active_stake": "13737110410072",
   "live_delegators": 5862,
-  "live_saturation": 17.54,
+  "live_saturation": 17.56,
   "margin": 0.0097,
   "fixed_cost": "540000000",
-  "block_count": 9590,
+  "block_count": 9595,
   "recent_blocks": [
+    {
+      "height": 14284589,
+      "time": 1796376298,
+      "epoch": 671,
+      "hash": "86261b5aa2dc8442edb3e71615f328dae1abc3bc939421a8da4fd52d35b5cc3b"
+    },
+    {
+      "height": 14284172,
+      "time": 1796368474,
+      "epoch": 671,
+      "hash": "26521375f6ea4b4f4f41594ec5b4ce7633804ce141a5f403669cb2e16f75016d"
+    },
+    {
+      "height": 14282662,
+      "time": 1796338455,
+      "epoch": 671,
+      "hash": "909fc8ec1bdef2a4066c7eb15a2b80a4a9cd3969672e0c1e76ec58539d5cbd50"
+    },
+    {
+      "height": 14282450,
+      "time": 1796333633,
+      "epoch": 671,
+      "hash": "9278ca7f8952825442ead44f0b0a3bd944d1d89ebfb328808576160053da4055"
+    },
+    {
+      "height": 14282322,
+      "time": 1796330961,
+      "epoch": 671,
+      "hash": "41ed376602fba6992c5231335e3d2b35abe0c8fd7c9f95fe2fe7c69d077872e0"
+    },
     {
       "height": 14280887,
       "time": 1796301488,
       "epoch": 671,
       "hash": "659816f692140e8cef4e3aeac19f98603e685a125d749746978373df2f1f0173"
-    },
-    {
-      "height": 14280552,
-      "time": 1796294953,
-      "epoch": 671,
-      "hash": "0a778f753a52e459c68906afdb4497bdc21de936760ce662544a14d0aea8dc8c"
-    },
-    {
-      "height": 14277713,
-      "time": 1796237491,
-      "epoch": 671,
-      "hash": "55c5d3a9fefea2819cacbf4ca2481991106c2b2f3ddd898284dd856119b84645"
-    },
-    {
-      "height": 14275667,
-      "time": 1796195274,
-      "epoch": 671,
-      "hash": "88de88503b7b60d7c580867e7d6507460c0bc656f05fe2009291c29504ce6fed"
-    },
-    {
-      "height": 14273290,
-      "time": 1796148470,
-      "epoch": 671,
-      "hash": "8f20972520c87cf47f7289cc1af9b26cafe80bbd7aaa87dcd45d98c8b4ac744b"
-    },
-    {
-      "height": 14272732,
-      "time": 1796137413,
-      "epoch": 671,
-      "hash": "55067e3b2e01abe193d2f9e3fb53d579e9d907a6097e3c09907136de3c09700a"
     }
   ],
   "epoch": {
     "no": 671,
     "start": 1796075091,
     "length": 432000,
-    "blocks": 8
+    "blocks": 13
   },
   "recent_delegators": [
     {
@@ -122,5 +122,5 @@
       "time": 1787611889
     }
   ],
-  "updated": "2026-12-03T17:24:26Z"
+  "updated": "2026-12-04T09:43:43Z"
 }
