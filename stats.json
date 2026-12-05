@@ -1,12 +1,18 @@
 {
-  "live_stake": "13674971159179",
+  "live_stake": "13673681116474",
   "active_stake": "13737110410072",
-  "live_delegators": 5860,
+  "live_delegators": 5859,
   "live_saturation": 17.52,
   "margin": 0.0097,
   "fixed_cost": "540000000",
-  "block_count": 9598,
+  "block_count": 9599,
   "recent_blocks": [
+    {
+      "height": 14290716,
+      "time": 1796499853,
+      "epoch": 671,
+      "hash": "2ef66b03b21053370a529004ede97b071166cbbf2b75de08531a89e2a92b4cb5"
+    },
     {
       "height": 14287310,
       "time": 1796430777,
@@ -36,19 +42,13 @@
       "time": 1796368474,
       "epoch": 671,
       "hash": "26521375f6ea4b4f4f41594ec5b4ce7633804ce141a5f403669cb2e16f75016d"
-    },
-    {
-      "height": 14282662,
-      "time": 1796338455,
-      "epoch": 671,
-      "hash": "909fc8ec1bdef2a4066c7eb15a2b80a4a9cd3969672e0c1e76ec58539d5cbd50"
     }
   ],
   "epoch": {
     "no": 671,
     "start": 1796075091,
     "length": 432000,
-    "blocks": 16
+    "blocks": 17
   },
   "recent_delegators": [
     {
@@ -122,5 +122,5 @@
       "time": 1787611889
     }
   ],
-  "updated": "2026-12-05T12:01:52Z"
+  "updated": "2026-12-05T20:32:28Z"
 }
