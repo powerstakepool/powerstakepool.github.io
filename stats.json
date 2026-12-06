@@ -1,8 +1,8 @@
 {
-  "live_stake": "13677602756588",
+  "live_stake": "13687598149688",
   "active_stake": "13711661772080",
   "live_delegators": 5859,
-  "live_saturation": 17.52,
+  "live_saturation": 17.53,
   "margin": 0.0097,
   "fixed_cost": "540000000",
   "block_count": 9601,
@@ -122,5 +122,5 @@
       "time": 1787611889
     }
   ],
-  "updated": "2026-12-06T11:58:11Z"
+  "updated": "2026-12-06T20:36:03Z"
 }
