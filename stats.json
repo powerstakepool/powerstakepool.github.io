@@ -1,5 +1,5 @@
 {
-  "live_stake": "13692594956913",
+  "live_stake": "13692409726135",
   "active_stake": "13677602756588",
   "live_delegators": 5855,
   "live_saturation": 17.53,
@@ -122,5 +122,5 @@
       "time": 1787611889
     }
   ],
-  "updated": "2026-12-11T05:52:41Z"
+  "updated": "2026-12-11T23:30:46Z"
 }
