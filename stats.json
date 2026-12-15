@@ -1,12 +1,36 @@
 {
-  "live_stake": "13689527545666",
+  "live_stake": "13667940453467",
   "active_stake": "13677602756588",
-  "live_delegators": 5853,
-  "live_saturation": 17.53,
+  "live_delegators": 5852,
+  "live_saturation": 17.50,
   "margin": 0.0097,
   "fixed_cost": "540000000",
-  "block_count": 9619,
+  "block_count": 9623,
   "recent_blocks": [
+    {
+      "height": 14331802,
+      "time": 1797332690,
+      "epoch": 673,
+      "hash": "6b71c058ffbc923b063ea478239c5349d93070525be5010b400fd1eaf5e1cde3"
+    },
+    {
+      "height": 14331160,
+      "time": 1797318990,
+      "epoch": 673,
+      "hash": "ff9c83517373c3f8aae7342c83b40ac62286e1b393f820fda5ec5c0f9fe7ae2b"
+    },
+    {
+      "height": 14329514,
+      "time": 1797284624,
+      "epoch": 673,
+      "hash": "5187879a9739eb36d6cd0129f590f7ca9d7f834f766369106df65733f0b4c9d2"
+    },
+    {
+      "height": 14328802,
+      "time": 1797269946,
+      "epoch": 673,
+      "hash": "1e300bdf3e4a18935b6882ff43caad4a724ae2261bb179fff085ee8a2fc9d3d6"
+    },
     {
       "height": 14328062,
       "time": 1797255266,
@@ -18,37 +42,13 @@
       "time": 1797223243,
       "epoch": 673,
       "hash": "42440578ef909c9ee2552bf70ec1a87ef2f0762e32cfb93f51b554906996b5e0"
-    },
-    {
-      "height": 14326491,
-      "time": 1797222864,
-      "epoch": 673,
-      "hash": "0e0fcca25f1a78b502fb624779a32fb85e362d554c4b466252a38d24adb99ead"
-    },
-    {
-      "height": 14322475,
-      "time": 1797144071,
-      "epoch": 673,
-      "hash": "40f2e1ee1b6215fa16ece99a5bcf4292e0818d545b34164a8658609af340f35c"
-    },
-    {
-      "height": 14321894,
-      "time": 1797132066,
-      "epoch": 673,
-      "hash": "280c6ed3d78e01c733773b59059e950f9a482fa08c1a0174b0e1847b340e1f91"
-    },
-    {
-      "height": 14320497,
-      "time": 1797103733,
-      "epoch": 673,
-      "hash": "42313502ab0455bba589d7bf32751825806a72f5da7b20382adc90208d0433be"
     }
   ],
   "epoch": {
     "no": 673,
     "start": 1796939091,
     "length": 432000,
-    "blocks": 7
+    "blocks": 11
   },
   "recent_delegators": [
     {
@@ -122,5 +122,5 @@
       "time": 1787611889
     }
   ],
-  "updated": "2026-12-14T14:01:14Z"
+  "updated": "2026-12-15T12:03:25Z"
 }
