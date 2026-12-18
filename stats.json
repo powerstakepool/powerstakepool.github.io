@@ -1,7 +1,7 @@
 {
-  "live_stake": "13680402567041",
+  "live_stake": "13679559795799",
   "active_stake": "13693177855921",
-  "live_delegators": 5852,
+  "live_delegators": 5850,
   "live_saturation": 17.51,
   "margin": 0.0097,
   "fixed_cost": "540000000",
@@ -122,5 +122,5 @@
       "time": 1787611889
     }
   ],
-  "updated": "2026-12-18T09:37:08Z"
+  "updated": "2026-12-18T17:43:12Z"
 }
