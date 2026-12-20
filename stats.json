@@ -5,8 +5,14 @@
   "live_saturation": 17.51,
   "margin": 0.0097,
   "fixed_cost": "540000000",
-  "block_count": 9636,
+  "block_count": 9637,
   "recent_blocks": [
+    {
+      "height": 14355124,
+      "time": 1797800395,
+      "epoch": 674,
+      "hash": "bcb681ab32a5dd0e59bf0cb6952fe831b46fe9c53db21730cd375ffba61527fc"
+    },
     {
       "height": 14354078,
       "time": 1797779242,
@@ -36,28 +42,15 @@
       "time": 1797682241,
       "epoch": 674,
       "hash": "e3d5701513c63a938f3164b2d687805f58f64aa0efdf7133c1fad003b1db32d7"
-    },
-    {
-      "height": 14346065,
-      "time": 1797619040,
-      "epoch": 674,
-      "hash": "fb15b7087f1be5d096df0ac9c80281455915f5c9b4fa3f4397088a139aa15e56"
     }
   ],
   "epoch": {
     "no": 674,
     "start": 1797371091,
     "length": 432000,
-    "blocks": 12
+    "blocks": 13
   },
   "recent_delegators": [
-    {
-      "stake": "stake1u838304ld69q2hp3gtjqfxfef7zjnu4mcjzq7csave7ug6spzk9ee",
-      "amount": "290353749",
-      "epoch": 676,
-      "tx": "83393aaad5ac5d93f5eeb6ce110029b14284874914c5187fab44fc5283ef1da8",
-      "time": 1797506757
-    },
     {
       "stake": "stake1u80ts9yy7n0ux7exdm9eu5cuyqflkus7ecm0fpxvl4drtpssezn4q",
       "amount": "8442973455",
@@ -120,7 +113,14 @@
       "epoch": 653,
       "tx": "a65f6e8d8891ba2a7921492b48380acbc3b9622e8447183d90d77040f3cf30b4",
       "time": 1787773366
+    },
+    {
+      "stake": "stake1u85pj5fc4mdttry48xfxw83tmnvghfcwzqxw4k306svwhpgrpkzkg",
+      "amount": "603080640235",
+      "epoch": 653,
+      "tx": "c32621f24d26ad7f9fb073e9c3f7c2a913d850bed2f4cb9c032e89d2b90de578",
+      "time": 1787611889
     }
   ],
-  "updated": "2026-12-20T17:21:00Z"
+  "updated": "2026-12-20T21:36:48Z"
 }
