@@ -5,8 +5,20 @@
   "live_saturation": 17.51,
   "margin": 0.0097,
   "fixed_cost": "540000000",
-  "block_count": 9634,
+  "block_count": 9636,
   "recent_blocks": [
+    {
+      "height": 14354078,
+      "time": 1797779242,
+      "epoch": 674,
+      "hash": "c1f5057facedfb8ede7306f7c94bf4d5d432865a6b65ed63a95afdab187cb43c"
+    },
+    {
+      "height": 14353652,
+      "time": 1797771287,
+      "epoch": 674,
+      "hash": "80fead09d8f81fdea109c84ecee42bd185f0251e725269512a8ae2fffc04e859"
+    },
     {
       "height": 14350655,
       "time": 1797710060,
@@ -30,27 +42,22 @@
       "time": 1797619040,
       "epoch": 674,
       "hash": "fb15b7087f1be5d096df0ac9c80281455915f5c9b4fa3f4397088a139aa15e56"
-    },
-    {
-      "height": 14344302,
-      "time": 1797584623,
-      "epoch": 674,
-      "hash": "99a0334b655953211028d9a0fb64835311fa87191add9bc99cac7fe9729ca6be"
-    },
-    {
-      "height": 14340671,
-      "time": 1797512259,
-      "epoch": 674,
-      "hash": "5d728f99dc3f21b496947b90d8dcdd95f347b05bf7925e44c328e1bcc26c6932"
     }
   ],
   "epoch": {
     "no": 674,
     "start": 1797371091,
     "length": 432000,
-    "blocks": 10
+    "blocks": 12
   },
   "recent_delegators": [
+    {
+      "stake": "stake1u838304ld69q2hp3gtjqfxfef7zjnu4mcjzq7csave7ug6spzk9ee",
+      "amount": "290353749",
+      "epoch": 676,
+      "tx": "83393aaad5ac5d93f5eeb6ce110029b14284874914c5187fab44fc5283ef1da8",
+      "time": 1797506757
+    },
     {
       "stake": "stake1u80ts9yy7n0ux7exdm9eu5cuyqflkus7ecm0fpxvl4drtpssezn4q",
       "amount": "8442973455",
@@ -113,14 +120,7 @@
       "epoch": 653,
       "tx": "a65f6e8d8891ba2a7921492b48380acbc3b9622e8447183d90d77040f3cf30b4",
       "time": 1787773366
-    },
-    {
-      "stake": "stake1u85pj5fc4mdttry48xfxw83tmnvghfcwzqxw4k306svwhpgrpkzkg",
-      "amount": "603080640235",
-      "epoch": 653,
-      "tx": "c32621f24d26ad7f9fb073e9c3f7c2a913d850bed2f4cb9c032e89d2b90de578",
-      "time": 1787611889
     }
   ],
-  "updated": "2026-12-19T21:21:26Z"
+  "updated": "2026-12-20T17:21:00Z"
 }
