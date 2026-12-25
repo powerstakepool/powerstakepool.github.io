@@ -5,8 +5,20 @@
   "live_saturation": 17.51,
   "margin": 0.0097,
   "fixed_cost": "540000000",
-  "block_count": 9652,
+  "block_count": 9654,
   "recent_blocks": [
+    {
+      "height": 14375519,
+      "time": 1798211998,
+      "epoch": 675,
+      "hash": "86b85e02471f055c6f796fab4a282628fa7a571006e3496c37affcd17a8aa649"
+    },
+    {
+      "height": 14374717,
+      "time": 1798195401,
+      "epoch": 675,
+      "hash": "867f45181fa7da9e1064684fa56002d531bfd115de7c46c629d0b7bfc2d693e3"
+    },
     {
       "height": 14374038,
       "time": 1798182173,
@@ -30,25 +42,13 @@
       "time": 1798155528,
       "epoch": 675,
       "hash": "bb5a4317c8dbc9185c70a34be743c671fede41a2777553ea1c5bec248636ce53"
-    },
-    {
-      "height": 14369617,
-      "time": 1798093559,
-      "epoch": 675,
-      "hash": "0d4d5d727a0e342bacfacea56e4b7f1b12af461590f5c993d3209b0a3d9005ff"
-    },
-    {
-      "height": 14368996,
-      "time": 1798080723,
-      "epoch": 675,
-      "hash": "52b8f72abde04b718acf6b616641dead5460dbf86587f0a49c95f2691be96966"
     }
   ],
   "epoch": {
     "no": 675,
     "start": 1797803091,
     "length": 432000,
-    "blocks": 15
+    "blocks": 17
   },
   "recent_delegators": [
     {
@@ -122,5 +122,5 @@
       "time": 1787773366
     }
   ],
-  "updated": "2026-12-25T10:29:40Z"
+  "updated": "2026-12-25T18:43:26Z"
 }
