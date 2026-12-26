@@ -1,6 +1,6 @@
 {
-  "live_stake": "13683458057104",
-  "active_stake": "13681581129714",
+  "live_stake": "13687090979559",
+  "active_stake": "13683194870429",
   "live_delegators": 5849,
   "live_saturation": 17.51,
   "margin": 0.0097,
@@ -45,10 +45,10 @@
     }
   ],
   "epoch": {
-    "no": 675,
-    "start": 1797803091,
+    "no": 676,
+    "start": 1798235091,
     "length": 432000,
-    "blocks": 17
+    "blocks": 0
   },
   "recent_delegators": [
     {
@@ -60,67 +60,67 @@
     },
     {
       "stake": "stake1u80ts9yy7n0ux7exdm9eu5cuyqflkus7ecm0fpxvl4drtpssezn4q",
-      "amount": "8444689728",
+      "amount": "8446580480",
       "epoch": 671,
       "tx": "28f57e578f3b8e153d07bb0e362287bfc8da00d3c89dc08f2954d57ae3493beb",
       "time": 1795642831
     },
     {
       "stake": "stake1u9gkvrhzflshwt7p2r0csxapzhlj052ed02zt7ngmgz5yzs93g5uu",
-      "amount": "1708445373019",
+      "amount": "1708827891358",
       "epoch": 666,
       "tx": "20b773c7cb75f3a0608a33a16dbd6f26c148ef9b19898b4162016fb66fe94c52",
       "time": 1793139643
     },
     {
       "stake": "stake1uyzgawgwmeen7chlslwycwu0h9l7jx2932qa87jzszc3qxc5e4y5k",
-      "amount": "154103700",
+      "amount": "154138203",
       "epoch": 660,
       "tx": "46a8047a9385dd1896a47acf000779bb026a7eba5b5935ca23e87e5b13dc966d",
       "time": 1790625870
     },
     {
       "stake": "stake1uy64wua6lzaj02w97xfdq35chdfcx3v4nd9l43j22fwd6qcuzt0h3",
-      "amount": "18715858866",
+      "amount": "18720049317",
       "epoch": 659,
       "tx": "5f5a0ac5b455df7c2290c7a96e82b192a16c681e9ff4f7fa67746db41e5d8d56",
       "time": 1790329734
     },
     {
       "stake": "stake1u9234mcyj0jvddzl0n9pyngmu3c3l9ed5e05tw2t42nq9jqn3ycs9",
-      "amount": "18373727793",
+      "amount": "18377841754",
       "epoch": 657,
       "tx": "55f724b6c14de01b75b93de1b10290a379b2fc1bb13683923fd1e7bc8f3b37d8",
       "time": 1789419854
     },
     {
       "stake": "stake1ux5qxwxf8ywrdj966s7ezlatl0dhq97t2trmla4y6fckhxc27h0fu",
-      "amount": "85158761",
+      "amount": "85177827",
       "epoch": 657,
       "tx": "44bbdb5987bd8722ce0ee0eabf73cd75e06fa014da0797825d8da91da31de3b3",
       "time": 1789182737
     },
     {
       "stake": "stake1u9gy787vkpjuxgplv9s6ljg7krl0d4qupnxqteld92lv2zsa68tr5",
-      "amount": "5239113183",
+      "amount": "5240286354",
       "epoch": 653,
       "tx": "45955704ad9e493c95ed5fbee21c58932bb73e1d65f424bc29dc7f7c3702bf01",
       "time": 1787571641
     },
     {
       "stake": "stake1uycqs09h068xjxv085jag7ecv7xt2vug2uy4sydkvj66jsqfsqw6u",
-      "amount": "1697096968",
+      "amount": "1697476945",
       "epoch": 653,
       "tx": "fc51b33856e0326eecfdf743ddbe133dd65b19b6eb1dbbb40aadee63ae503df2",
       "time": 1787497160
     },
     {
       "stake": "stake1uxv9as0h9wuxmmw0ktyw337aw0hmm7mcp97ey2dzg27ahuc4fqp2r",
-      "amount": "2456595",
+      "amount": "2457145",
       "epoch": 653,
       "tx": "a65f6e8d8891ba2a7921492b48380acbc3b9622e8447183d90d77040f3cf30b4",
       "time": 1787773366
     }
   ],
-  "updated": "2026-12-25T18:43:26Z"
+  "updated": "2026-12-26T01:11:12Z"
 }
