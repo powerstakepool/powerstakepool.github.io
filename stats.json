@@ -1,8 +1,8 @@
 {
-  "live_stake": "13602459607517",
+  "live_stake": "13591820003178",
   "active_stake": "13687090979559",
-  "live_delegators": 5844,
-  "live_saturation": 17.40,
+  "live_delegators": 5843,
+  "live_saturation": 17.39,
   "margin": 0.0097,
   "fixed_cost": "540000000",
   "block_count": 9681,
@@ -51,6 +51,13 @@
     "blocks": 7
   },
   "recent_delegators": [
+    {
+      "stake": "stake1u87kx56pvx9rc0jtknhsh6czl7vzc3p2ngnhx56nh39q2ssp7ju9s",
+      "amount": "10639604339",
+      "epoch": 679,
+      "tx": "5d13d2e42e22c11485f668c823d85dc721299f1bb952ed6317338f59a27a8c87",
+      "time": 1798740572
+    },
     {
       "stake": "stake1uyhq39ms65splced88vnsm6yfxmp2nvuzgt80hzsmcz3pagsm60jd",
       "amount": "3708990028",
@@ -113,14 +120,7 @@
       "epoch": 653,
       "tx": "fc51b33856e0326eecfdf743ddbe133dd65b19b6eb1dbbb40aadee63ae503df2",
       "time": 1787497160
-    },
-    {
-      "stake": "stake1u9gy787vkpjuxgplv9s6ljg7krl0d4qupnxqteld92lv2zsa68tr5",
-      "amount": "5241878690",
-      "epoch": 653,
-      "tx": "45955704ad9e493c95ed5fbee21c58932bb73e1d65f424bc29dc7f7c3702bf01",
-      "time": 1787571641
     }
   ],
-  "updated": "2027-01-02T13:41:37Z"
+  "updated": "2027-01-02T20:00:33Z"
 }
